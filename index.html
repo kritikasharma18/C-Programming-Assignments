@@ -1,0 +1,251 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>C Programming Assignments</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="https://kit.fontawesome.com/e98ca68c2a.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <div class="header">
+            <i class="fa-solid fa-code header-icon header-icon-left"></i>
+            <i class="fa-solid fa-code header-icon header-icon-right"></i>
+            <h1>C Programming Assignments</h1>
+            <h4>Kritika Sharma | BCA First Semester | Dezyne École College</h4>
+        </div>
+
+        <!-- Main Section -->
+        <div class="main">
+
+            <!-- Left Menu -->
+            <div class="left-pane">
+
+                <h3>My Programs</h3>
+
+                <ul class="menu">
+                    <li onclick="loadFile(0)">Program 1</li>
+                    <li onclick="loadFile(1)">Program 2</li>
+                    <li onclick="loadFile(2)">Program 3</li>
+                    <li onclick="loadFile(3)">Program 4</li>
+                    <li onclick="loadFile(4)">Program 5</li>
+                    <li onclick="loadFile(5)">Program 6</li>
+                    <li onclick="loadFile(6)">Program 7</li>
+                    <li onclick="loadFile(7)">Program 8</li>
+                    <li onclick="loadFile(8)">Program 9</li>
+                    <li onclick="loadFile(9)">Program 10</li>
+                    <li onclick="loadFile(10)">Program 11</li>
+                    <li onclick="loadFile(11)">Program 12</li>
+                    <li onclick="loadFile(12)">Program 13</li>
+                    <li onclick="loadFile(13)">Program 14</li>
+                    <li onclick="loadFile(14)">Program 15</li>
+                    <li onclick="loadFile(15)">Program 16</li>
+                    <li onclick="loadFile(16)">Program 17</li>
+                    <li onclick="loadFile(17)">Program 18</li>
+                    <li onclick="loadFile(18)">Program 19</li>
+                    <li onclick="loadFile(19)">Program 20</li>
+                </ul>
+
+            </div>
+
+            <!-- Right Section -->
+            <div class="right-pane">
+
+                <div class="heading">
+                    <h2>My C Programs</h2>
+                    <p>Select a program to view its question and code.</p>
+                </div>
+
+                <!-- Question -->
+                <div class="question">
+                    <i class="fa-solid fa-laptop-code question-icon"></i>
+                    <span id="question">Welcome to My C Programming Assignments!</span>
+                </div>
+
+                <!-- Code and Output -->
+                <div class="program-area">
+
+                    <!-- Code Box -->
+                    <div class="code-section">
+
+                        <h3><i class="fa-solid fa-code"></i> Program Code</h3>
+
+                        <div class="code-box">
+                            <pre id="output">Your selected program code will appear here...</pre>
+                        </div>
+
+                    </div>
+
+                    <!-- Output Box -->
+                    <div class="result-section">
+
+                        <h3><i class="fa-solid fa-chart-simple"></i> Program Output</h3>
+
+                        <div class="result-box">
+                            <pre id="result">Select a program to view its sample output.</pre>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+
+            <p>Kritika Sharma | 2026 | C Programming Project</p>
+
+            <div class="footer-links">
+
+                <a href="https://github.com/kritikasharma18/C-Programming-Assignments" target="_blank">
+                    <i class="fab fa-github"></i>
+                </a>
+
+                <a href="https://www.linkedin.com/in/kritika-sharma-501a71425/" target="_blank">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- JavaScript -->
+    <script>
+
+        let filenames = [
+            "programs/Assignment 1(Q.17)/assignment 1 (Q.17).c",
+            "programs/Assignment 2 (Q.19)/assignment 2 (Q.19).c",
+            "programs/Assignment 3 (Q.22)/Question22.c",
+            "programs/Assignment 4(Q.27)/Assignment 4 (Q.27).c",
+            "programs/Assignment 5(Q.28)/Assignment 5(Q.28).c",
+            "programs/Assignment 6 (Q.29)/Assignment6.c",
+            "programs/Assignment 7 (Q.32)/Assignment 7 (Q .32).c",
+            "programs/Assignment 8 (Q.34)/Assignment 8 (Q.34).c",
+            "programs/Assignment 9(Q.35)/assignmnet 9.c",
+            "programs/Assignmnet 10(Q.37)/Untitled1.c",
+            "programs/Assignment 11(Q.38)/aasignmnet 11.c",
+            "programs/Assignmnet 12(Q.41)/sorting.c",
+            "programs/Assignment 13Q.42)/Assignment 13(Q.42).c",
+            "programs/Assinment 14(Q.43)/assignment (Q.43).c",
+            "programs/Assignment15(Q.51)/Untitled1.c",
+            "programs/Assignmnet 16(Q.47)/Untitled1.c",
+            "programs/Assignmnet 17(Q.48)/Untitled1.c",
+            "programs/Assignment 18(Q.54)/Untitled1.c",
+            "programs/Assignment 19 (Q.61)/Untitled1.c",
+            "programs/Assignmnet 20(Q.62)/Untitled1.c"
+        ];
+
+        let quesNames = [
+            "Write a program to print Hello World",
+            "Write a program to add two numbers",
+            "Write a program to subtract two numbers",
+            "Write a program to multiply two numbers",
+            "Write a program to divide two numbers",
+            "Write a program to find the largest of three numbers",
+            "Write a program to find the smallest of three numbers",
+            "Write a program to check if a number is even or odd",
+            "Write a program to check if a number is prime or not",
+            "Write a program to find the factorial of a number",
+            "Write a program to print Hello World",
+            "Write a program to add two numbers",
+            "Write a program to subtract two numbers",
+            "Write a program to multiply two numbers",
+            "Write a program to divide two numbers",
+            "Write a program to find the largest of three numbers",
+            "Write a program to find the smallest of three numbers",
+            "Write a program to check if a number is even or odd",
+            "Write a program to check if a number is prime or not",
+            "Write a program to find the factorial of a number"
+        ];
+
+        // Sample Output Preview
+        let sampleOutputs = [
+            "Hello World!",
+            "Enter two numbers: 10 20\nSum = 30",
+            "Enter two numbers: 20 10\nDifference = 10",
+            "Enter two numbers: 5 4\nProduct = 20",
+            "Enter two numbers: 20 5\nDivision = 4",
+            "Enter three numbers: 10 20 30\nLargest number = 30",
+            "Enter three numbers: 10 20 30\nSmallest number = 10",
+            "Enter a number: 8\n8 is Even",
+            "Enter a number: 7\n7 is a Prime Number",
+            "Enter a number: 5\nFactorial = 120",
+            "Hello World!",
+            "Enter two numbers: 15 25\nSum = 40",
+            "Enter two numbers: 30 10\nDifference = 20",
+            "Enter two numbers: 6 5\nProduct = 30",
+            "Enter two numbers: 50 10\nDivision = 5",
+            "Enter three numbers: 12 25 18\nLargest number = 25",
+            "Enter three numbers: 12 25 18\nSmallest number = 12",
+            "Enter a number: 9\n9 is Odd",
+            "Enter a number: 11\n11 is a Prime Number",
+            "Enter a number: 4\nFactorial = 24"
+        ];
+
+        function loadFile(index) {
+
+            let question = document.getElementById("question");
+            let output = document.getElementById("output");
+            let result = document.getElementById("result");
+
+            question.textContent = quesNames[index];
+
+            output.textContent = "Loading program...";
+
+            result.textContent = sampleOutputs[index] +
+                "\n\n(Sample Output Preview)";
+
+            fetch(filenames[index])
+
+            .then(response => {
+
+                if (!response.ok) {
+                    throw new Error("Program file not found! Please check file path.");
+                }
+
+                return response.text();
+
+            })
+
+            .then(data => {
+
+                output.textContent = data;
+
+            })
+
+            .catch(error => {
+
+                output.textContent = error.message;
+
+            });
+
+            let items = document.querySelectorAll(".menu li");
+
+            items.forEach(item => {
+                item.classList.remove("active");
+            });
+
+            items[index].classList.add("active");
+
+        }
+
+    </script>
+
+</body>
+</html>
